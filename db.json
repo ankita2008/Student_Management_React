@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": "2",
+      "name": "Rahul",
+      "phone": "9999999999",
+      "email": "rahul@gmail.com",
+      "age": 20,
+      "class": "BCA",
+      "grade": "A",
+      "image": "../images/student2.jpg"
+    },
+    {
+      "name": "Ankita",
+      "phone": "111111111111",
+      "email": "anku@gmail.com",
+      "age": "21",
+      "class": "B.Sc",
+      "grade": "A",
+      "image": "../images/student1.jpg",
+      "id": "Zax_WQ9SXSQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
