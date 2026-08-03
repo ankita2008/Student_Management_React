@@ -113,14 +113,19 @@ function StudentForm({ editStudent, setEditStudent }) {
       </div>
 
       <div className="col">
-        <input
-          className="form-control"
-          placeholder="Image URL"
-          name="image"
-          value={student.image}
-          onChange={handleChange}
-        />
-      </div>
+  <select
+    className="form-select"
+    name="image"
+    value={student.image}
+    onChange={handleChange}
+  >
+    <option value="">Select Image</option>
+    <option value="/images/student1.jpg">Tisha</option>
+    <option value="/images/student2.jpg">Akash</option>
+    <option value="/images/ankita.jpeg">Ankita</option>
+    {/* <option value="/images/student4.jpg">Student 4</option> */}
+  </select>
+</div>
 
       <div className="col">
         <button className="btn btn-success w-100">

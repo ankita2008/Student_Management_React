@@ -1,16 +1,6 @@
 {
   "students": [
     {
-      "id": "2",
-      "name": "Akash",
-      "phone": "9999999999",
-      "email": "akash@gmail.com",
-      "age": 20,
-      "class": "BCA",
-      "grade": "A",
-      "image": "../images/student2.jpg"
-    },
-    {
       "name": "Tisha",
       "phone": "111111111111",
       "email": "tisha@gmail.com",
@@ -19,6 +9,26 @@
       "grade": "A",
       "image": "../images/student1.jpg",
       "id": "Zax_WQ9SXSQ"
+    },
+    {
+      "name": "Akash",
+      "phone": "222222222",
+      "email": "akash@gmail.com",
+      "age": "22",
+      "class": "BCA",
+      "grade": "B",
+      "image": "/images/student2.jpg",
+      "id": "1kPdqb3HLQc"
+    },
+    {
+      "name": "Riya",
+      "phone": "3333333333",
+      "email": "riya@gmail.com",
+      "age": "23",
+      "class": "MCA",
+      "grade": "A",
+      "image": "/images/student1.jpg",
+      "id": "4aKsz0Gdxsc"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
