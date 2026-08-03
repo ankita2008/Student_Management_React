@@ -38,8 +38,8 @@ function Home() {
 
           <div className="text-end">
             <h5>Total Students : {students.length}</h5>
-            <h5>Classes : 3</h5>
-            <h5>Grades : A / B / C</h5>
+            <h5>Subject : 3</h5>
+            <h5>Exam : 01</h5>
           </div>
 
         </div>

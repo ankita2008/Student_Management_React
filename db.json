@@ -2,18 +2,18 @@
   "students": [
     {
       "id": "2",
-      "name": "Rahul",
+      "name": "Akash",
       "phone": "9999999999",
-      "email": "rahul@gmail.com",
+      "email": "akash@gmail.com",
       "age": 20,
       "class": "BCA",
       "grade": "A",
       "image": "../images/student2.jpg"
     },
     {
-      "name": "Ankita",
+      "name": "Tisha",
       "phone": "111111111111",
-      "email": "anku@gmail.com",
+      "email": "tisha@gmail.com",
       "age": "21",
       "class": "B.Sc",
       "grade": "A",
